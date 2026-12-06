@@ -1,21 +1,32 @@
 {
-  "activeVersion": "v1.9.68",
+  "activeVersion": "v1.9.69",
   "added": [
-    "Botanical Palm-Lined Boulevards & Laser-Scanned Island Foliage: Added feather-leaflet Royal & Coconut Palms, scanned tropical trees, Jacarandas, pines, shrubs, ferns, coastal cliffs, street benches, planters & hydrants across all 74 islands",
-    "Luxury Art Deco Casino & Nightclub Interiors: Added stepped neon facades, palm-flanked brick plazas, Calacatta marble & dark terrazzo floors, 3D crystal chandeliers, backlit VIP cocktail bars, velvet lounge booths & a 25-tile glowing dance floor"
+    "Full Walk-In Venue & Sidewalk Collision Coverage: Added solid interior colliders for Casino VIP bars, gaming tables, slot machines, Nightclub DJ stage, neon bar, arcade cabinets, lounge booths, and Airport sidewalk canopy columns",
+    "Expanded VIP & Fun Smartphone Controls: Added scrollable Roulette Red/Black/Zero bets, VIP Lounge & Arcade options, and one-tap Cancel Active Race controls"
   ],
-  "buildPhase": "Release v1.9.68 Live — Photoreal Coastal Open-World Overhaul: 2K Photogrammetry PBR World, Botanical Palm Boulevards, Sculpted Clear-Coat Cars & Art Deco Venues",
-  "buildStatus": "Release v1.9.68 Live — Photoreal Coastal Open-World Overhaul: 2K Photogrammetry PBR World, Botanical Palm Boulevards, Sculpted Clear-Coat Cars & Art Deco Venues",
+  "buildPhase": "Release v1.9.69 Live — Wave 18 Forensic Bug Audit & Performance Update: VIP & Fun App, Venue & Boulevard Collisions, Cloud Business Sync, 10 Hz Multiplayer & Shadow Optimization",
+  "buildStatus": "Release v1.9.69 Live — Wave 18 Forensic Bug Audit & Performance Update: VIP & Fun App, Venue & Boulevard Collisions, Cloud Business Sync, 10 Hz Multiplayer & Shadow Optimization",
   "changed": [
-    "2K Photogrammetry PBR World & Volumetric Atmosphere: Upgraded terrain, wet asphalt, concrete sidewalks, and all 17 house shell finishes to 2K photogrammetry textures, removed artificial grass tinting, doubled mountain mesh resolution, and enabled Volumetric Fog & dynamic sky recapture",
-    "Sculpted Aerodynamic Vehicles & Clear-Coat Paints: Re-sculpted all 8 vehicles with flush-glazed greenhouses, panoramic roofs, muscular fender haunches, and 7 dual-layer Clear-Coat metallic-flake paints"
+    "Gameplay, Economy & Persistence Fixes: Fixed VIP & Fun Home-screen app launch, Nightclub/Casino cash & odds checks, Weekly Statement Business Empire dividends & mortgage-default Credit Score penalties, Paramedic patient visibility, Wanted land/sea unit conversion, and Cloud Passive Business reconciliation",
+    "10 Hz Multiplayer & Virtual Shadow Map Optimization: Restored live 10 Hz UDP vessel & port-crane sync, aligned boulevard benches & Entertainment Strip road/plaza elevations, and eliminated non-Nanite Virtual Shadow Map queue overflows"
   ],
   "historyLog": [
     {
-      "id": "milestone-v1968-photoreal-coastal-openworld-overhaul",
-      "version": "v1.9.68",
-      "timestampUtc": "2026-11-26T17:09:52Z",
-      "summary": "Published TrueHelm v1.9.68 Live Release: Delivered a comprehensive photoreal visual overhaul with 2K photogrammetry PBR terrain, road, and architectural materials, natural coastal grass & high-resolution cliffs, Volumetric Fog, botanical Royal & Coconut Palms, laser-scanned trees & palm-lined boulevards, all 8 sculpted aerodynamic vehicles with Clear-Coat metallic-flake paints, and luxury Art Deco Casino & Nightclub interiors.",
+      "id": "milestone-v1969-wave18-forensic-bug-audit",
+      "version": "v1.9.69",
+      "timestampUtc": "2026-12-06T20:37:18Z",
+      "summary": "Published TrueHelm v1.9.69 Live Release: Completed the Wave 18 full-world forensic bug audit fixing Smartphone VIP & Fun app launch, Casino/Nightclub/Race/Responder rules, Entertainment Strip road & plaza elevations, interior venue & Airport pillar collisions, boulevard bench alignment, cloud Passive Business reconciliation, weekly mortgage credit scoring, 10 Hz UDP multiplayer sync, and Virtual Shadow Map non-Nanite shadow performance.",
+      "added": [
+        "Full Walk-In Venue & Sidewalk Collision Coverage: Added solid interior colliders for Casino VIP bars, gaming tables, slot machines, Nightclub DJ stage, neon bar, arcade cabinets, lounge booths, and Airport sidewalk canopy columns",
+        "Expanded VIP & Fun Smartphone Controls: Added scrollable Roulette Red/Black/Zero bets, VIP Lounge & Arcade options, and one-tap Cancel Active Race controls"
+      ],
+      "changed": [
+        "Gameplay, Economy & Persistence Fixes: Fixed VIP & Fun Home-screen app launch, Nightclub/Casino cash & odds checks, Weekly Statement Business Empire dividends & mortgage-default Credit Score penalties, Paramedic patient visibility, Wanted land/sea unit conversion, and Cloud Passive Business reconciliation",
+        "10 Hz Multiplayer & Virtual Shadow Map Optimization: Restored live 10 Hz UDP vessel & port-crane sync, aligned boulevard benches & Entertainment Strip road/plaza elevations, and eliminated non-Nanite Virtual Shadow Map queue overflows"
+      ],
+      "removed": []
+    },
+    {
       "added": [
         "Botanical Palm-Lined Boulevards & Laser-Scanned Island Foliage: Added feather-leaflet Royal & Coconut Palms, scanned tropical trees, Jacarandas, pines, shrubs, ferns, coastal cliffs, street benches, planters & hydrants across all 74 islands",
         "Luxury Art Deco Casino & Nightclub Interiors: Added stepped neon facades, palm-flanked brick plazas, Calacatta marble & dark terrazzo floors, 3D crystal chandeliers, backlit VIP cocktail bars, velvet lounge booths & a 25-tile glowing dance floor"
@@ -24,7 +35,10 @@
         "2K Photogrammetry PBR World & Volumetric Atmosphere: Upgraded terrain, wet asphalt, concrete sidewalks, and all 17 house shell finishes to 2K photogrammetry textures, removed artificial grass tinting, doubled mountain mesh resolution, and enabled Volumetric Fog & dynamic sky recapture",
         "Sculpted Aerodynamic Vehicles & Clear-Coat Paints: Re-sculpted all 8 vehicles with flush-glazed greenhouses, panoramic roofs, muscular fender haunches, and 7 dual-layer Clear-Coat metallic-flake paints"
       ],
-      "removed": []
+      "id": "milestone-v1968-photoreal-coastal-openworld-overhaul",
+      "summary": "Published TrueHelm v1.9.68 Live Release: Delivered a comprehensive photoreal visual overhaul with 2K photogrammetry PBR terrain, road, and architectural materials, natural coastal grass & high-resolution cliffs, Volumetric Fog, botanical Royal & Coconut Palms, laser-scanned trees & palm-lined boulevards, all 8 sculpted aerodynamic vehicles with Clear-Coat metallic-flake paints, and luxury Art Deco Casino & Nightclub interiors.",
+      "timestampUtc": "2026-11-26T17:09:52Z",
+      "version": "v1.9.68"
     },
     {
       "added": [
@@ -1384,7 +1398,7 @@
   "latestReleaseTag": "v1.9.54",
   "syncMode": "on-launcher-release",
   "updatedAtUtc": "2026-11-23T14:01:27Z",
-  "updatedUtc": "2026-11-26T17:09:52Z",
+  "updatedUtc": "2026-12-06T20:37:18Z",
   "versionLogs": [
     {
       "added": [
