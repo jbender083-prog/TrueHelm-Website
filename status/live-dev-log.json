@@ -1,16 +1,31 @@
 {
-  "activeVersion": "v1.9.69",
+  "activeVersion": "v1.9.70",
   "added": [
-    "Full Walk-In Venue & Sidewalk Collision Coverage: Added solid interior colliders for Casino VIP bars, gaming tables, slot machines, Nightclub DJ stage, neon bar, arcade cabinets, lounge booths, and Airport sidewalk canopy columns",
-    "Expanded VIP & Fun Smartphone Controls: Added scrollable Roulette Red/Black/Zero bets, VIP Lounge & Arcade options, and one-tap Cancel Active Race controls"
+    "3D Stocked Supermarket Aisles, Direct Shelf Pickup & Car Trunk Storage: Stocked grocery gondolas, illuminated glass dairy/beverage coolers, angled 3D produce crates, and checkout lanes with direct [E] crosshair shelf pickup, handheld 3D grocery bags, and [G] rear car-trunk grocery storage",
+    "Direct Island Marina Boat Delivery, Jet Ski Straddle Posture & HUD Waypoints: Free one-tap Deliver to Island Marina summoning in Marine Dealership and Smartphone Charters, dedicated Jet Ski straddle handlebar riding animations, interactive 3D home bed sleeping, [F] in-cab boat trailer launch/winch, Coast Guard ocean swimmer pickup, and live 3D-to-2D HUD waypoints + top compass heading bar"
   ],
-  "buildPhase": "Release v1.9.69 Live — Wave 18 Forensic Bug Audit & Performance Update: VIP & Fun App, Venue & Boulevard Collisions, Cloud Business Sync, 10 Hz Multiplayer & Shadow Optimization",
-  "buildStatus": "Release v1.9.69 Live — Wave 18 Forensic Bug Audit & Performance Update: VIP & Fun App, Venue & Boulevard Collisions, Cloud Business Sync, 10 Hz Multiplayer & Shadow Optimization",
+  "buildPhase": "Release v1.9.70 Live — Wave 19 Live Playtest, 3D Supermarket Merchandising, Direct Marina Boat Delivery, Jet Ski Straddle Posture & Zero-Clipping World Overhaul",
+  "buildStatus": "Release v1.9.70 Live — Wave 19 Live Playtest, 3D Supermarket Merchandising, Direct Marina Boat Delivery, Jet Ski Straddle Posture & Zero-Clipping World Overhaul",
   "changed": [
-    "Gameplay, Economy & Persistence Fixes: Fixed VIP & Fun Home-screen app launch, Nightclub/Casino cash & odds checks, Weekly Statement Business Empire dividends & mortgage-default Credit Score penalties, Paramedic patient visibility, Wanted land/sea unit conversion, and Cloud Passive Business reconciliation",
-    "10 Hz Multiplayer & Virtual Shadow Map Optimization: Restored live 10 Hz UDP vessel & port-crane sync, aligned boulevard benches & Entertainment Strip road/plaza elevations, and eliminated non-Nanite Virtual Shadow Map queue overflows"
+    "Dry Harbor Skiff Hulls, Boating QoL & Land Career Balance: Recalibrated Harbor Skiff buoyancy and hull water masking for bone-dry cockpits, added a high-speed (> 6.5 kts) accidental exit guard, smoother shallow-water shoreline sliding, stronger reverse water braking, and boosted land career payouts",
+    "World-Wide Zero-Clipping & Vehicle Polish: Refined hypercar carbon side intakes and hollow car cabin floorpans, blocked outdoor car prompts while indoors, slimmed starter-home ceiling fixtures, prevented home rugs/upgrades/chimneys from poking through walls or ceilings, cleared front-yard lawn/tree road overhang, and preserved lush 3-material violet blossoms on optimized Jacaranda trees"
   ],
   "historyLog": [
+    {
+      "id": "milestone-v1970-wave19-supermarket-playability-zeroclip",
+      "version": "v1.9.70",
+      "timestampUtc": "2026-12-09T02:41:19Z",
+      "summary": "Published TrueHelm v1.9.70 Live Release: Upgraded Harbor Town Grocery Stores with full 3D stocked shelves, produce displays, glass coolers, direct first-person shelf pickup, 3D carried grocery bags, and car-trunk loading; added free direct Island Marina boat & Jet Ski summoning, dedicated Jet Ski straddle riding posture, dry Harbor Skiff hull masking, in-cab trailer launch/winch, interactive 3D home bed sleeping, 3D-to-2D HUD waypoints & compass heading bar, boosted land job payouts, and a comprehensive zero-clipping sweep across vehicles, homes, venues, trees, and roads.",
+      "added": [
+        "3D Stocked Supermarket Aisles, Direct Shelf Pickup & Car Trunk Storage: Stocked grocery gondolas, illuminated glass dairy/beverage coolers, angled 3D produce crates, and checkout lanes with direct [E] crosshair shelf pickup, handheld 3D grocery bags, and [G] rear car-trunk grocery storage",
+        "Direct Island Marina Boat Delivery, Jet Ski Straddle Posture & HUD Waypoints: Free one-tap Deliver to Island Marina summoning in Marine Dealership and Smartphone Charters, dedicated Jet Ski straddle handlebar riding animations, interactive 3D home bed sleeping, [F] in-cab boat trailer launch/winch, Coast Guard ocean swimmer pickup, and live 3D-to-2D HUD waypoints + top compass heading bar"
+      ],
+      "changed": [
+        "Dry Harbor Skiff Hulls, Boating QoL & Land Career Balance: Recalibrated Harbor Skiff buoyancy and hull water masking for bone-dry cockpits, added a high-speed (> 6.5 kts) accidental exit guard, smoother shallow-water shoreline sliding, stronger reverse water braking, and boosted land career payouts",
+        "World-Wide Zero-Clipping & Vehicle Polish: Refined hypercar carbon side intakes and hollow car cabin floorpans, blocked outdoor car prompts while indoors, slimmed starter-home ceiling fixtures, prevented home rugs/upgrades/chimneys from poking through walls or ceilings, cleared front-yard lawn/tree road overhang, and preserved lush 3-material violet blossoms on optimized Jacaranda trees"
+      ],
+      "removed": []
+    },
     {
       "id": "milestone-v1969-wave18-forensic-bug-audit",
       "version": "v1.9.69",
