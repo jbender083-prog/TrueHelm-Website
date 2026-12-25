@@ -1,16 +1,31 @@
 {
-  "activeVersion": "v1.9.71",
+  "activeVersion": "v1.9.72",
   "added": [
-    "Dynamic Trailer Boat Refit, Offshore Swimmer Rescue & Boat-Deck Fishing: Refit any empty boat trailer at the ramp to winch owned trailerable boats or personal watercraft straight out of the water, cast fishing lines directly from personal boat and superyacht decks, view VIP Charter courses and remote vessels on boat chartplotters, and trigger [R] Coast Guard lifebuoy rescue offshore",
-    "Full Save Persistence & Authentic Casino Table Rules: Added cross-session save persistence for car-trunk groceries, moored personal vessels, active VIP Yacht Charters, and custom home interior themes, alongside authentic shoe-dealt Blackjack (soft Aces and 3:2 natural 21) and European Single-Zero Roulette (35:1 Green Zero)"
+    "1024x1024 Island Architectural, Venue & Character PBR Texture Suite: Added high-resolution normal, ambient-occlusion, roughness, metallic, and albedo maps for walnut and coastal oak joinery, Carrara marble, subway tile, boucle linen, quilted leather, brushed stainless and brass hardware, casino emerald felt, illuminated 3-reel slot screens, reflective street signage, and human skin, hair, denim, and woven fabrics",
+    "High-Detail Walkable Airliner Flight Deck, Airport Ground Fleet & Executive Rideshare Chauffeurs: Added sculpted flight-deck yokes, 16-knob autopilot glareshields, 36-switch overhead panels, FMS keypads, 22-blade turbofans, slotted Fowler flaps, multi-lamp PAPI approach boxes, aerodynamic rideshare roof beacons, and anatomical executive chauffeurs in tailored suits"
   ],
-  "buildPhase": "Release v1.9.71 Live — Wave 20 Frame-Time Performance Overhaul, Iterative Multi-Pass Bug Convergence & Full Gameplay Polish",
-  "buildStatus": "Release v1.9.71 Live — Wave 20 Frame-Time Performance Overhaul, Iterative Multi-Pass Bug Convergence & Full Gameplay Polish",
+  "buildPhase": "Release v1.9.72 Live — Wave 21 Photorealistic On-Island 3D Models & 1K PBR Surface Materials Overhaul",
+  "buildStatus": "Release v1.9.72 Live — Wave 21 Photorealistic On-Island 3D Models & 1K PBR Surface Materials Overhaul",
   "changed": [
-    "CPU & GPU Frame-Time Performance Overhaul: Batched harbor fender and mooring instance transforms, cached static foliage shadows, culled distant boulders and unseen cockpit/cabin render targets, throttled distant dock and weather horizon updates, and streamlined Smartphone GPS map drawing",
-    "Multi-Pass Gameplay, UI & Zero-Bug Polish: Expanded sub-grid hull water masking so compact open boats stay bone-dry at every angle, berthed VIP Charter yachts parallel along the pier, added mid-ride [E] rideshare curb exits, high-speed vehicle exit safety guards, bank-tilted jet flight displays, counter line-of-sight checks in grocery stores, and tenant-leased home locks"
+    "Complete On-Island 3D Geometry Overhaul (Boats Strictly Preserved): Rebuilt 190+ on-island 3D models with multi-segment architectural bevels, lathed profiles, sculpted upholstery, 4-level LOD chains, and exact zero-clipping collision envelopes across all homes, appliances, town roads, dealerships, casino and nightclub venues, floating marina piers, port cranes, lighthouses, and coastal forests",
+    "Upgraded Island Vehicles & Modular Human Wardrobe: Elevated all 8 cars with 52-segment tires, forged alloy spokes, cross-drilled brake rotors, 6-piston calipers, windshield wipers, and tactile first-person cockpit switchgear, and refined all modular human bodies, tailored cargo and dress trousers, collared shirts, footwear, hats, and eyewear"
   ],
   "historyLog": [
+    {
+      "id": "milestone-v1972-wave21-photoreal-island-3d-models",
+      "version": "v1.9.72",
+      "timestampUtc": "2026-12-25T03:08:15Z",
+      "summary": "Published TrueHelm v1.9.72 Live Release: Rebuilt 190+ on-island 3D models and 50+ 1K PBR texture maps across residential architecture, interactive Shaker kitchens, furniture, home upgrades, harbor town roads and signage, casino and nightclub interiors, car and marine showrooms, floating marina docks, lighthouses, coastal pine and royal palm forests, regional airports, walkable airliner cockpits, all 8 cars, executive rideshare chauffeurs, and modular human characters while keeping every boat and ship untouched.",
+      "added": [
+        "1024x1024 Island Architectural, Venue & Character PBR Texture Suite: Added high-resolution normal, ambient-occlusion, roughness, metallic, and albedo maps for walnut and coastal oak joinery, Carrara marble, subway tile, boucle linen, quilted leather, brushed stainless and brass hardware, casino emerald felt, illuminated 3-reel slot screens, reflective street signage, and human skin, hair, denim, and woven fabrics",
+        "High-Detail Walkable Airliner Flight Deck, Airport Ground Fleet & Executive Rideshare Chauffeurs: Added sculpted flight-deck yokes, 16-knob autopilot glareshields, 36-switch overhead panels, FMS keypads, 22-blade turbofans, slotted Fowler flaps, multi-lamp PAPI approach boxes, aerodynamic rideshare roof beacons, and anatomical executive chauffeurs in tailored suits"
+      ],
+      "changed": [
+        "Complete On-Island 3D Geometry Overhaul (Boats Strictly Preserved): Rebuilt 190+ on-island 3D models with multi-segment architectural bevels, lathed profiles, sculpted upholstery, 4-level LOD chains, and exact zero-clipping collision envelopes across all homes, appliances, town roads, dealerships, casino and nightclub venues, floating marina piers, port cranes, lighthouses, and coastal forests",
+        "Upgraded Island Vehicles & Modular Human Wardrobe: Elevated all 8 cars with 52-segment tires, forged alloy spokes, cross-drilled brake rotors, 6-piston calipers, windshield wipers, and tactile first-person cockpit switchgear, and refined all modular human bodies, tailored cargo and dress trousers, collared shirts, footwear, hats, and eyewear"
+      ],
+      "removed": []
+    },
     {
       "id": "milestone-v1971-wave20-performance-and-bug-convergence",
       "version": "v1.9.71",
