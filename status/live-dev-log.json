@@ -1,16 +1,31 @@
 {
-  "activeVersion": "v1.9.70",
+  "activeVersion": "v1.9.71",
   "added": [
-    "3D Stocked Supermarket Aisles, Direct Shelf Pickup & Car Trunk Storage: Stocked grocery gondolas, illuminated glass dairy/beverage coolers, angled 3D produce crates, and checkout lanes with direct [E] crosshair shelf pickup, handheld 3D grocery bags, and [G] rear car-trunk grocery storage",
-    "Direct Island Marina Boat Delivery, Jet Ski Straddle Posture & HUD Waypoints: Free one-tap Deliver to Island Marina summoning in Marine Dealership and Smartphone Charters, dedicated Jet Ski straddle handlebar riding animations, interactive 3D home bed sleeping, [F] in-cab boat trailer launch/winch, Coast Guard ocean swimmer pickup, and live 3D-to-2D HUD waypoints + top compass heading bar"
+    "Dynamic Trailer Boat Refit, Offshore Swimmer Rescue & Boat-Deck Fishing: Refit any empty boat trailer at the ramp to winch owned trailerable boats or personal watercraft straight out of the water, cast fishing lines directly from personal boat and superyacht decks, view VIP Charter courses and remote vessels on boat chartplotters, and trigger [R] Coast Guard lifebuoy rescue offshore",
+    "Full Save Persistence & Authentic Casino Table Rules: Added cross-session save persistence for car-trunk groceries, moored personal vessels, active VIP Yacht Charters, and custom home interior themes, alongside authentic shoe-dealt Blackjack (soft Aces and 3:2 natural 21) and European Single-Zero Roulette (35:1 Green Zero)"
   ],
-  "buildPhase": "Release v1.9.70 Live — Wave 19 Live Playtest, 3D Supermarket Merchandising, Direct Marina Boat Delivery, Jet Ski Straddle Posture & Zero-Clipping World Overhaul",
-  "buildStatus": "Release v1.9.70 Live — Wave 19 Live Playtest, 3D Supermarket Merchandising, Direct Marina Boat Delivery, Jet Ski Straddle Posture & Zero-Clipping World Overhaul",
+  "buildPhase": "Release v1.9.71 Live — Wave 20 Frame-Time Performance Overhaul, Iterative Multi-Pass Bug Convergence & Full Gameplay Polish",
+  "buildStatus": "Release v1.9.71 Live — Wave 20 Frame-Time Performance Overhaul, Iterative Multi-Pass Bug Convergence & Full Gameplay Polish",
   "changed": [
-    "Dry Harbor Skiff Hulls, Boating QoL & Land Career Balance: Recalibrated Harbor Skiff buoyancy and hull water masking for bone-dry cockpits, added a high-speed (> 6.5 kts) accidental exit guard, smoother shallow-water shoreline sliding, stronger reverse water braking, and boosted land career payouts",
-    "World-Wide Zero-Clipping & Vehicle Polish: Refined hypercar carbon side intakes and hollow car cabin floorpans, blocked outdoor car prompts while indoors, slimmed starter-home ceiling fixtures, prevented home rugs/upgrades/chimneys from poking through walls or ceilings, cleared front-yard lawn/tree road overhang, and preserved lush 3-material violet blossoms on optimized Jacaranda trees"
+    "CPU & GPU Frame-Time Performance Overhaul: Batched harbor fender and mooring instance transforms, cached static foliage shadows, culled distant boulders and unseen cockpit/cabin render targets, throttled distant dock and weather horizon updates, and streamlined Smartphone GPS map drawing",
+    "Multi-Pass Gameplay, UI & Zero-Bug Polish: Expanded sub-grid hull water masking so compact open boats stay bone-dry at every angle, berthed VIP Charter yachts parallel along the pier, added mid-ride [E] rideshare curb exits, high-speed vehicle exit safety guards, bank-tilted jet flight displays, counter line-of-sight checks in grocery stores, and tenant-leased home locks"
   ],
   "historyLog": [
+    {
+      "id": "milestone-v1971-wave20-performance-and-bug-convergence",
+      "version": "v1.9.71",
+      "timestampUtc": "2026-12-25T00:41:22Z",
+      "summary": "Published TrueHelm v1.9.71 Live Release: Delivered major CPU and GPU frame-time optimizations across harbor fenders, floating docks, coastal foliage shadows, cockpit render targets, and Smartphone maps; completed multi-pass bug convergence across boats, trailers, vehicles, airliners, homes, grocery stores, and HUD waypoints; added dynamic empty-trailer boat winching, offshore Coast Guard swimmer rescue, boat-deck fishing, authentic Blackjack and Single-Zero Roulette rules, and full save/multiplayer parity.",
+      "added": [
+        "Dynamic Trailer Boat Refit, Offshore Swimmer Rescue & Boat-Deck Fishing: Refit any empty boat trailer at the ramp to winch owned trailerable boats or personal watercraft straight out of the water, cast fishing lines directly from personal boat and superyacht decks, view VIP Charter courses and remote vessels on boat chartplotters, and trigger [R] Coast Guard lifebuoy rescue offshore",
+        "Full Save Persistence & Authentic Casino Table Rules: Added cross-session save persistence for car-trunk groceries, moored personal vessels, active VIP Yacht Charters, and custom home interior themes, alongside authentic shoe-dealt Blackjack (soft Aces and 3:2 natural 21) and European Single-Zero Roulette (35:1 Green Zero)"
+      ],
+      "changed": [
+        "CPU & GPU Frame-Time Performance Overhaul: Batched harbor fender and mooring instance transforms, cached static foliage shadows, culled distant boulders and unseen cockpit/cabin render targets, throttled distant dock and weather horizon updates, and streamlined Smartphone GPS map drawing",
+        "Multi-Pass Gameplay, UI & Zero-Bug Polish: Expanded sub-grid hull water masking so compact open boats stay bone-dry at every angle, berthed VIP Charter yachts parallel along the pier, added mid-ride [E] rideshare curb exits, high-speed vehicle exit safety guards, bank-tilted jet flight displays, counter line-of-sight checks in grocery stores, and tenant-leased home locks"
+      ],
+      "removed": []
+    },
     {
       "id": "milestone-v1970-wave19-supermarket-playability-zeroclip",
       "version": "v1.9.70",
